@@ -1,4 +1,3 @@
----
 Developed with 💙 by [Miguel Tibincoski](https://github.com/migtibincoski), based on the [Asaas API](https://docs.asaas.com/reference/about-this-doc).
 <br /><br />
 <a href="https://github.com/migtibincoski" target="_blank" style="margin-right: 15px;">
