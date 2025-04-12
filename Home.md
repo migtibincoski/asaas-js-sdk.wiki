@@ -1,5 +1,3 @@
-# Welcome to the asaas-node-sdk Wiki!
-
 The `asaas-node-sdk` is a modern and developer-friendly Node.js SDK designed to simplify integration with the [Asaas API](vscode-file://vscode-app/c:/Users/tibin/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/code/electron-sandbox/workbench/workbench.html). This wiki will guide you through the setup, usage, and advanced features of the SDK.
 
 > [!IMPORTANT]
