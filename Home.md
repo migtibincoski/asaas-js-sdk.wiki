@@ -44,11 +44,57 @@ console.log(payment);
 ```
 
 ## Core Features
-- **Payments:** Create, update, and manage payments.
-- **Subscriptions:** Automate recurring payments.
-- **Customers:** Manage customer data.
-- **Error Handling:** Built-in error normalization with detailed messages.
-- **TypeScript Support:** Full type definitions for safer and faster development.
+- ⚠️ Payment
+  - ✅ Create new payment
+  - ⚠️ List payments
+  - ❌ Create new payment with credit card
+  - ❌ Capture payment with Pre-Authorization
+  - ❌ Pay a charge with a credit card
+  - ❌ Retrieve payment billing information
+  - ❌ Payment viewing information
+  - ❌ Retrieve a single payment
+  - ❌ Update existing payment
+  - ❌ Delete payment
+  - ❌ Restore removed payment
+  - ❌ Retrieve status of a payment
+  - ❌ Refund payment
+  - ❌ Get digitable bill line
+  - ❌ Get QR Code for Pix payments
+  - ❌ Confirm cash receipt
+  - ❌ Undo cash receipt confirmation
+  - ❌ Sales simulator
+  - ❌ Retrieve payment escrow in the Escrow Account
+  - ❌ Recovering payment limits
+- ❌ Sandbox Actions
+- ❌ Payment with summary data
+- ❌ Credit Card
+- ❌ Payment Refund
+- ❌ Payment Split
+- ❌ Payment Document
+- ❌ Customer
+- ❌ Notification
+- ❌ Installment
+- ❌ Subscription
+- ❌ Pix
+- ❌ Pix Transaction
+- ❌ Recurring Pix
+- ❌ Payment Link
+- ❌ Checkout
+- ❌ Transfer
+- ❌ Anticipation
+- ❌ Payment Dunning
+- ❌ Bill
+- ❌ Mobile Phone Recharge
+- ❌ Credit Bureau Report
+- ❌ Financial Transaction
+- ❌ Finance
+- ❌ Account info
+- ❌ Invoice
+- ❌ Fiscal Info
+- ❌ Webhook
+- ❌ Subaccount
+- ❌ Account Document
+- ❌ Chargeback
 
 ## Examples
 - Create a Customer
