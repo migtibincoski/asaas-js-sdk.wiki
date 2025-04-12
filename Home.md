@@ -5,7 +5,7 @@ The `asaas-node-sdk` is a modern and developer-friendly Node.js SDK designed to 
 > [!IMPORTANT]
 > This package is still under development. Please be careful when using it! If you find a bug in it, feel free to create an issue [here](../issues) or suggest a pull request [here](../pulls).
 
-## 📖 Table of Contents
+## Table of Contents
 - [Introduction](#introduction)
 - [Installation](#installation)
 - [Getting Started](#getting-started)
@@ -145,7 +145,7 @@ We welcome contributions! If you'd like to contribute:
 - Submit a pull request with your changes.
 - For more details, see the [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md) file.
 
-## 📚 Documentation
+## Documentation
 For a full list of methods and features, visit the official Asaas API Reference or explore the SDK's source code.
 
 Feel free to explore the other pages in this wiki for more detailed guides and advanced usage!
